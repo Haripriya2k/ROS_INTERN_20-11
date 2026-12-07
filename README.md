@@ -252,7 +252,3 @@ ros2 pkg prefix my_bot
 - The robot simulation depends on the required Gazebo plugins, bridges, robot description resources, and sensor topics being available.
 - If a launch or build command reports a missing dependency or resource, check the package dependencies and paths in the relevant package's `CMakeLists.txt`, `package.xml`, and launch files.
 - The QoS example is intended to demonstrate publisher reliability settings and intentional message gaps; the subscriber in this repository is configured as BEST_EFFORT.
-
-## License
-
-No project license is specified in the package metadata. Add a license file and update the package metadata before redistributing the project.
